@@ -468,6 +468,8 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 }
 
 /* v2 review fixes */
+.proofcard{margin-top:16px;background:#fff;border-radius:var(--r-m);padding:24px 30px;color:var(--body)}
+.proofcard b{color:var(--forest)}
 .proofline{margin-top:24px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(181,211,174,.25)}
 .proofline b{color:#fff}
 .midcta{background:var(--forest);color:#fff;border-radius:var(--r-l);padding:36px 48px;margin:0 0 16px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
