@@ -669,3 +669,5 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .calwrap{position:relative}
 .calload{position:absolute;left:0;right:0;top:120px;text-align:center;color:var(--body);font-size:16px;padding:0 20px}
 .cal{position:relative;z-index:1}
+.cs .yours{font-size:17px;padding:16px 18px}
+.cs .links .tlink{font-size:17px}
