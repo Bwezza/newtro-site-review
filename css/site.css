@@ -593,3 +593,12 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:900px){.facts{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.calwrap,.cal{min-height:0;height:1180px}.facts{grid-template-columns:1fr}}
+
+/* v3 round 3: 16px floor for readable text, footer wraps */
+.foot{font-size:16px}
+.foot .fcol p,.madein,.hero .fine,.cform .fine,.calfb,.addr2,.err,.fld label{font-size:16px}
+.foot .fcol p{line-height:1.9}
+.madein{flex-basis:100%;padding:0}
+.foot{padding-bottom:40px}
+.svc h3,.cs h3,.fd .role,.facts b,.jump a{font-size:16px}
+@media (max-width:900px){.foot{padding-bottom:110px}.madein{padding:0}}
