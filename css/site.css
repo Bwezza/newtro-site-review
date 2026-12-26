@@ -4,7 +4,7 @@
 @font-face{font-family:"NSans";src:local("Avenir Next"),local("AvenirNext-Regular"),url(/fonts/mulish-normal.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
 
 :root{
-  --sage:#E2E7DE;--forest:#1D3328;--forest-2:#24402F;--moss:#3D5748;--soft:#F4F6F1;--white:#fff;
+  --sage:#E2E7DE;--forest:#1D3328;--forest-2:#24402F;--moss:#34503F;--soft:#F4F6F1;--white:#fff;
   --leaf:#B5D3AE;--leaf-hover:#C9E0C3;--mint:#D6E8D0;--body:#2D463A;--rule:#C9D2C5;--on-dark:#C6D4CB;
   --serif:"Iowan Old Style","NSerif",Palatino,Georgia,serif;
   --sans:"Avenir Next","NSans",Avenir,system-ui,-apple-system,"Segoe UI",sans-serif;

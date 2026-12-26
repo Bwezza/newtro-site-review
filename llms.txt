@@ -7,7 +7,7 @@ Newtro Pty Ltd, ABN 38 656 767 047. Directors: Brent Werry and John Balestri. Ad
 ## Key pages
 - [Home](https://newtro.ai/): what we do, how we move a business off spreadsheets, and common questions
 - [Services](https://newtro.ai/services/): websites and platforms, automation and AI, CRM integration, Meta and Google ads tracked to the sale, dashboards, Xero and MYOB, portals and apps, security and hosting, moving off spreadsheets
-- [Our platforms](https://newtro.ai/case-studies/): Quote King, Garage to Rooms, Typed By Hand, Typed By Me, Typed By Us, Button Pro
+- [Our platforms](https://newtro.ai/case-studies/): Quote King, Garage to Rooms, Typed By Hand, Typed By Me, Button Pro
 - [About](https://newtro.ai/about/): Brent Werry and John Balestri, company details
 - [Contact](https://newtro.ai/contact/): book a free 30 minute call or send a message
 - [Privacy](https://newtro.ai/privacy/)
