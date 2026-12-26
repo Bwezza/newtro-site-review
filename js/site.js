@@ -102,6 +102,13 @@
 
   // booking iframe: follow Cal.com size messages so nothing is clipped
   var cal=d.querySelector('iframe.cal');
+  if(cal&&cal.getAttribute('data-src')){
+    var go=function(){ if(!cal.src) cal.src=cal.getAttribute('data-src'); };
+    // load after the page has settled, or at once if someone heads for the calendar
+    window.addEventListener('load',function(){ setTimeout(go,2500); });
+    ['pointerdown','keydown','touchstart'].forEach(function(t){ window.addEventListener(t,go,{once:true,passive:true}); });
+    if(location.hash==='#book') window.addEventListener('load',go);
+  }
   if(cal){
     window.addEventListener('message',function(ev){
       if(!/^https:\/\/(app\.)?cal\.com$/.test(ev.origin)) return;
