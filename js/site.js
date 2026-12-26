@@ -105,7 +105,7 @@
   if(cal&&cal.getAttribute('data-src')){
     var go=function(){ if(!cal.src) cal.src=cal.getAttribute('data-src'); };
     // load after the page has settled, or at once if someone heads for the calendar
-    window.addEventListener('load',function(){ setTimeout(go,2500); });
+    window.addEventListener('load',function(){ setTimeout(go,1200); });
     ['pointerdown','keydown','touchstart'].forEach(function(t){ window.addEventListener(t,go,{once:true,passive:true}); });
     if(location.hash==='#book') window.addEventListener('load',go);
   }
