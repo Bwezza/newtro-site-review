@@ -582,3 +582,14 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .cbox .cform p{margin-bottom:0}
 .cbox .cform .err{color:#8A2424}
 .cbox .addr2 a{color:var(--forest)}
+
+/* v3 round 2 */
+.loop .tlink{color:var(--leaf)}
+.loop .tlink:hover{color:#fff}
+.final a:not(.btn),.midcta a:not(.btn){color:var(--leaf)}
+.steps-txt li{min-height:42vh}
+.calwrap{min-height:0}
+.cal{height:640px;transition:height .25s}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.facts{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.calwrap,.cal{min-height:0;height:1180px}.facts{grid-template-columns:1fr}}

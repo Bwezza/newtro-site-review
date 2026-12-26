@@ -5,12 +5,12 @@
 Newtro Pty Ltd, ABN 38 656 767 047. Directors: Brent Werry and John Balestri. Address: 30 Warayama Place, Rozelle NSW, Australia. Email: info@newtrodesigns.com. Serves businesses across Australia from Sydney.
 
 ## Key pages
-- [Home](https://newtrodesigns.com/): what we do, how we move a business off spreadsheets, and common questions
-- [Services](https://newtrodesigns.com/services/): websites and platforms, automation and AI, CRM integration, Meta and Google ads tracked to the sale, dashboards, Xero and MYOB, portals and apps, security and hosting, moving off spreadsheets
-- [Our platforms](https://newtrodesigns.com/case-studies/): Quote King, Garage to Rooms, Typed By Hand, Typed By Me, Typed By Us, Button Pro
-- [About](https://newtrodesigns.com/about/): Brent Werry and John Balestri, company details
-- [Contact](https://newtrodesigns.com/contact/): book a free 30 minute call or send a message
-- [Privacy](https://newtrodesigns.com/privacy/)
+- [Home](https://newtro.ai/): what we do, how we move a business off spreadsheets, and common questions
+- [Services](https://newtro.ai/services/): websites and platforms, automation and AI, CRM integration, Meta and Google ads tracked to the sale, dashboards, Xero and MYOB, portals and apps, security and hosting, moving off spreadsheets
+- [Our platforms](https://newtro.ai/case-studies/): Quote King, Garage to Rooms, Typed By Hand, Typed By Me, Typed By Us, Button Pro
+- [About](https://newtro.ai/about/): Brent Werry and John Balestri, company details
+- [Contact](https://newtro.ai/contact/): book a free 30 minute call or send a message
+- [Privacy](https://newtro.ai/privacy/)
 
 ## Facts
 - Pricing: the first call is free; after it Newtro sends a written plan with costs before any work starts.

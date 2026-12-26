@@ -49,4 +49,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://newtrodesigns.com/sitemap.xml
+Sitemap: https://newtro.ai/sitemap.xml

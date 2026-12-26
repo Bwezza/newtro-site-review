@@ -100,6 +100,16 @@
     });
   }
 
+  // booking iframe: follow Cal.com size messages so nothing is clipped
+  var cal=d.querySelector('iframe.cal');
+  if(cal){
+    window.addEventListener('message',function(ev){
+      if(!/^https:\/\/(app\.)?cal\.com$/.test(ev.origin)) return;
+      var m=ev.data, h=m&&m.data&&(m.data.iframeHeight||m.data.height);
+      if(m&&(m.type==='__dimensionChanged'||m.type==='dimension-changed')&&h>300) cal.style.height=Math.ceil(h)+'px';
+    });
+  }
+
   // close the mobile menu after picking a link
   var menu=d.querySelector('.menu');
   if(menu) menu.addEventListener('click',function(e){ if(e.target.tagName==='A') menu.removeAttribute('open'); });
