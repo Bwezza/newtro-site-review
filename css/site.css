@@ -632,3 +632,35 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
   .stakes .lead{margin-bottom:6px}
   .signs li{padding:12px 0}
 }
+/* v3 round 8: header Book on phones, quieter second hero line, product band, service detail */
+@media (max-width:900px){
+  .top .cta{display:inline-flex;margin-left:auto;order:2;padding:8px 18px;font-size:15px}
+  .top .menu{margin-left:10px;order:3}
+  .mbook{display:none!important}
+  .foot{padding-bottom:44px}
+}
+@media (max-width:380px){.top .cta{padding:8px 14px}.menu summary{padding:0 14px}}
+.h1 .h1b{display:block;font-size:.72em;color:var(--moss);margin-top:.1em}
+.band{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center;background:var(--forest);color:#fff;border-radius:var(--r-l);padding:64px 64px;margin-top:128px}
+.band h2{color:#fff;font-size:clamp(30px,3.4vw,46px);line-height:1.08;margin-bottom:16px}
+.band p{color:var(--on-dark);margin-bottom:18px}
+.band .tlink{color:var(--leaf);min-height:44px;display:inline-flex;align-items:center}
+.band .tlink:hover{color:#fff}
+.bandshot{margin:0;border-radius:var(--r-m);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.bandshot img{width:100%;height:auto}
+@media (max-width:900px){.band{grid-template-columns:1fr;gap:28px;padding:40px 28px;margin-top:96px}}
+@media (max-width:600px){.band{padding:32px 22px 24px;border-radius:24px;margin-top:80px}}
+.svcmore{margin-top:20px}
+.svcmore summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
+.svcmore summary::-webkit-details-marker{display:none}
+.svcmore summary h3{margin:0}
+.svcmore .pm{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);position:relative}
+.svcmore .pm::before,.svcmore .pm::after{content:"";position:absolute;left:9px;right:9px;top:14px;height:2px;background:var(--forest);border-radius:2px}
+.svcmore .pm::after{transform:rotate(90deg);transition:transform .3s var(--ease)}
+.svcmore[open] .pm::after{transform:rotate(0)}
+.svc .proof{margin-top:0}
+@media (min-width:601px){
+  .svcmore::details-content{content-visibility:visible;display:block}
+  .svcmore summary{pointer-events:none;cursor:default}
+  .svcmore .pm{display:none}
+}

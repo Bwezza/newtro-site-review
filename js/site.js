@@ -117,6 +117,9 @@
     });
   }
 
+  // services: detail lists stay open on wider screens
+  if(window.matchMedia('(min-width:601px)').matches){ [].forEach.call(d.querySelectorAll('details.svcmore'),function(x){x.open=true; var s=x.querySelector('summary'); if(s){s.setAttribute('tabindex','-1'); s.addEventListener('click',function(e){e.preventDefault();});}}); }
+
   // close the mobile menu after picking a link
   var menu=d.querySelector('.menu');
   if(menu) menu.addEventListener('click',function(e){ if(e.target.tagName==='A') menu.removeAttribute('open'); });
