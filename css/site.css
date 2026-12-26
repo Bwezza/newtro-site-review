@@ -617,3 +617,18 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .final .tlink:hover{color:#fff}
 @media (max-width:600px){.svc .ph{display:none}.svc{gap:18px}}
 @media (prefers-reduced-motion:reduce){.plat .tshot img{transition:none}}
+/* v3 round 7: proof above the fold, shorter phone pages */
+.hproof{margin-top:22px;max-width:560px;background:#fff;border-radius:16px;padding:14px 18px;font-size:16px;line-height:1.5;color:var(--body);border:1px solid var(--rule)}
+.hproof b{color:var(--forest);font-family:var(--serif);font-weight:400;font-size:20px;margin-right:4px}
+.hproof .tlink{white-space:nowrap}
+@media (max-width:600px){
+  .story-wrap .stage{display:none}
+  .steps-txt li{padding:20px 0 12px}
+  .steps-txt .k{margin-bottom:10px}
+  .caps .cap:not(.wide){grid-column:span 6;padding:20px 18px}
+  .caps .cap:not(.wide) p{display:none}
+  .caps .cap:not(.wide) h3{font-size:19px}
+  .caps .cap:not(.wide) .ico{margin-bottom:10px}
+  .stakes .lead{margin-bottom:6px}
+  .signs li{padding:12px 0}
+}
