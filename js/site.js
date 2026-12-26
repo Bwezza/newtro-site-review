@@ -1,4 +1,4 @@
-/* Newtro v2: small, dependency free motion. Respects prefers-reduced-motion. */
+/* Newtro v3 (from v2): small, dependency free motion. Respects prefers-reduced-motion. */
 (function(){
   var d=document,root=d.documentElement;
   var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -70,6 +70,34 @@
     function run(){ var h=window.innerHeight; par.forEach(function(el){var r=el.parentNode.getBoundingClientRect(); if(r.bottom<0||r.top>h) return; var p=(r.top+r.height/2-h/2)/h; el.style.transform='translate3d(0,'+(p*-28).toFixed(1)+'px,0) scale(1.08)';}); tick=false; }
     window.addEventListener('scroll',function(){ if(!tick){tick=true;requestAnimationFrame(run);} },{passive:true});
     run();
+  }
+
+
+  // mobile sticky "Book a call" (not on the contact page, hidden near the end)
+  var mb=d.querySelector('.mbook');
+  if(mb){
+    if(location.pathname.indexOf('/contact/')===0) mb.parentNode.removeChild(mb);
+    else{ var fin=d.querySelector('.final,.foot'); var mt=function(){ var nearEnd=fin&&fin.getBoundingClientRect().top<window.innerHeight; mb.classList.toggle('show',window.scrollY>480&&!nearEnd); }; mt(); window.addEventListener('scroll',mt,{passive:true}); }
+  }
+
+  // contact form: validation, spam guard, in place success
+  var f=d.getElementById('cform');
+  if(f){
+    var st=d.getElementById('fstatus'), btn=f.querySelector('button[type=submit]');
+    var rules=[['f-name','e-name',function(v){return v.trim().length>1;}],['f-email','e-email',function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());}],['f-msg','e-msg',function(v){return v.trim().length>4;}]];
+    function check(){ var first=null; rules.forEach(function(r){ var el=d.getElementById(r[0]), er=d.getElementById(r[1]); var ok=r[2](el.value); el.setAttribute('aria-invalid',ok?'false':'true'); if(ok){el.removeAttribute('aria-describedby');er.hidden=true;} else {el.setAttribute('aria-describedby',r[1]);er.hidden=false; if(!first) first=el;} }); return first; }
+    rules.forEach(function(r){ d.getElementById(r[0]).addEventListener('blur',function(){ if(this.value) check(); }); });
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var bad=check(); if(bad){ bad.focus(); st.className='status bad'; st.textContent='Please fix the highlighted fields.'; return; }
+      if(f.botcheck && f.botcheck.checked) return;
+      btn.disabled=true; btn.textContent='Sending'; st.className='status'; st.textContent='';
+      var data=new FormData(f);
+      fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:data}).then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.success,j:j};});}).then(function(res){
+        if(res.ok){ f.reset(); st.className='status ok'; st.textContent='Thanks, your message is on its way. Brent or John will reply within one business day.'; btn.textContent='Sent'; if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:'form-sent',title:'Contact form sent',event:true}); }
+        else { throw new Error('send'); }
+      }).catch(function(){ btn.disabled=false; btn.textContent='Send message'; st.className='status bad'; st.innerHTML='That did not send. Please try again, or email <a href="mailto:info@newtrodesigns.com">info@newtrodesigns.com</a>.'; });
+    });
   }
 
   // close the mobile menu after picking a link

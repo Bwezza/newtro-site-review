@@ -1,0 +1,26 @@
+# Newtro
+
+> Newtro is a Sydney tech consultancy run by Brent Werry and John Balestri. We rebuild websites and the systems behind them: CRM, automation, AI, Meta and Google ads tracked to sales, Xero and MYOB, portals, apps and live dashboards.
+
+Newtro Pty Ltd, ABN 38 656 767 047. Directors: Brent Werry and John Balestri. Address: 30 Warayama Place, Rozelle NSW, Australia. Email: info@newtrodesigns.com. Serves businesses across Australia from Sydney.
+
+## Key pages
+- [Home](https://newtrodesigns.com/): what we do, how we move a business off spreadsheets, and common questions
+- [Services](https://newtrodesigns.com/services/): websites and platforms, automation and AI, CRM integration, Meta and Google ads tracked to the sale, dashboards, Xero and MYOB, portals and apps, security and hosting, moving off spreadsheets
+- [Our platforms](https://newtrodesigns.com/case-studies/): Quote King, Garage to Rooms, Typed By Hand, Typed By Me, Typed By Us, Button Pro
+- [About](https://newtrodesigns.com/about/): Brent Werry and John Balestri, company details
+- [Contact](https://newtrodesigns.com/contact/): book a free 30 minute call or send a message
+- [Privacy](https://newtrodesigns.com/privacy/)
+
+## Facts
+- Pricing: the first call is free; after it Newtro sends a written plan with costs before any work starts.
+- Verified outcome: at Garage to Rooms, Meta ad enquiries land in Quote King as a job card in about 7 seconds with an automatic email reply, where they used to be typed in by hand 12 hours to 2.5 days later.
+- Typed By Me and Button Pro are published on the Apple App Store by Newtro Pty Ltd.
+- Typed By Hand is an education platform with an AI blocker and proof of authorship, connected to schools through single sign on, Canvas and rostering.
+
+## Live products
+- Quote King: https://quoteking.au
+- Typed By Hand: https://typedbyhand.com
+- Typed By Me: https://typedbyme.com (https://apps.apple.com/au/app/typed-by-me/id6838087482)
+- Button Pro: https://buttonpro.io (https://apps.apple.com/au/app/button-pro/id6746983866)
+- Garage to Rooms: https://garagetorooms.com.au
