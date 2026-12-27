@@ -59,7 +59,7 @@
   if(jump && 'IntersectionObserver' in window){
     var links=[].slice.call(jump.querySelectorAll('a'));
     var jo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){var on=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('act',on); if(on&&window.scrollY>200&&jump.scrollWidth>jump.clientWidth){jump.scrollTo({left:a.offsetLeft-20,behavior:still?'auto':'smooth'});}});}});},{rootMargin:'-40% 0px -55% 0px'});
-    links.forEach(function(a){var s=d.querySelector(a.getAttribute('href')); if(s) jo.observe(s);});
+    links.forEach(function(a){var h=a.getAttribute('href')||''; if(h.charAt(0)!=='#') return; var s=d.querySelector(h); if(s) jo.observe(s);});
     window.addEventListener('scroll',function(){ if(window.scrollY<200){ links.forEach(function(a){a.classList.remove('act');}); if(jump.scrollLeft) jump.scrollLeft=0; } },{passive:true});
   }
 
@@ -118,6 +118,7 @@
   }
 
   // services: detail lists stay open on wider screens
+  [].forEach.call(d.querySelectorAll('details.svcmore'),function(x){x.open=true;});
   if(window.matchMedia('(min-width:601px)').matches){ [].forEach.call(d.querySelectorAll('details.svcmore'),function(x){x.open=true; var s=x.querySelector('summary'); if(s){s.setAttribute('tabindex','-1'); s.addEventListener('click',function(e){e.preventDefault();});}}); }
 
   // close the mobile menu after picking a link

@@ -732,3 +732,16 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .steps-txt li{min-height:40vh}
 .cap.wide .ph img{object-position:center top}
 @media (max-width:600px){.dashfig.framed{padding:12px 8px 14px;border-radius:22px}}
+
+/* v4 r3 */
+@media (max-width:600px){.caps .cap:not(.wide) p{display:block}}
+.btn:hover{background:var(--moss);border-color:var(--moss)}
+.btn.o:hover{background:#fff;color:var(--forest);border-color:var(--forest)}
+.btn.w:hover{background:var(--leaf);border-color:var(--leaf);color:var(--forest)}
+.btn.l:hover{background:var(--leaf-hover)}
+.top nav ul{font-size:16px}
+.jump a{font-size:16px}
+.h1 .h1b{font-size:.86em}
+.moves{margin-top:8px}
+.moves li{transition:transform .35s var(--ease)}
+.plat .tshot{margin-bottom:16px}
