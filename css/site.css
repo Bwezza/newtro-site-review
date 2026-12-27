@@ -745,3 +745,17 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .moves{margin-top:8px}
 .moves li{transition:transform .35s var(--ease)}
 .plat .tshot{margin-bottom:16px}
+
+/* v4 r4 */
+.calph{display:none}
+@media (max-width:600px){
+  .calwrap,.calfb{display:none}
+  .calph{display:block;background:var(--soft);border-radius:var(--r-m);padding:24px 22px}
+  .calph p{margin-bottom:16px;color:var(--body)}
+  .calph .btn{width:100%}
+  .caps .cap:not(.wide){grid-column:span 12}
+  .caps .cap:not(.wide) h3{font-size:22px}
+  .top .cta{font-size:16px}
+}
+.top nav a.on{color:var(--forest);background:#fff}
+@media (min-width:1024px){.jump{flex-wrap:wrap;overflow:visible;border-radius:26px;-webkit-mask-image:none;mask-image:none}}
