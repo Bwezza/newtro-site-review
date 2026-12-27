@@ -671,3 +671,52 @@ h2.big{font-size:var(--t-h2);line-height:1.05;letter-spacing:-.018em}
 .cal{position:relative;z-index:1}
 .cs .yours{font-size:17px;padding:16px 18px}
 .cs .links .tlink{font-size:17px}
+
+/* v4 (27 Dec 2026): company dashboards, pain led sections, WordPress page */
+.dashfig{margin:0}
+.dashfig img{display:block;width:100%;height:auto}
+.dashfig figcaption{margin-top:12px;font-size:16px;line-height:1.5;color:var(--body)}
+.dashfig figcaption b{color:var(--forest)}
+.herodash{margin-top:6px}
+.herodash img{width:112%;max-width:none;margin-left:-4%}
+.herodash figcaption{text-align:center}
+.dashsec{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.dashsec .dtx p{margin:20px 0 22px;color:var(--body);font-size:var(--t-m)}
+.dlist{list-style:none;display:grid;gap:10px;margin-bottom:22px}
+.dlist li{position:relative;padding-left:28px;color:var(--body)}
+.dlist li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;background:var(--mint);box-shadow:inset 0 0 0 4px var(--leaf)}
+.dashsec .tlink{min-height:44px;display:inline-flex;align-items:center}
+.svc .pain,.signs span{font-family:var(--serif)}
+.svc .pain{font-size:var(--t-l);line-height:1.4;color:var(--moss);font-style:italic;margin-bottom:14px;max-width:34ch}
+.signs span{font-size:var(--t-l);line-height:1.4;color:var(--forest)}
+.svcdash{margin-top:28px;background:var(--soft);border-radius:var(--r-m);padding:18px 14px 16px}
+.svcdash figcaption{padding:0 6px}
+.cs .csdash{grid-column:1/-1;margin:0 0 8px;background:var(--soft);border-radius:var(--r-m);padding:28px 28px 20px}
+.cs .csdash img{max-width:980px;margin:0 auto}
+.wpsteps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.wpsteps li{background:#fff;border-radius:var(--r-m);padding:30px 28px}
+.wpsteps .k{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--forest);color:#fff;font-weight:700;margin-bottom:18px}
+.wpsteps h3,.wpgrid h3{font-size:var(--t-h3);line-height:1.15;margin-bottom:10px}
+.wpsteps p,.wpgrid p{color:var(--body);font-size:var(--t-s)}
+.wpgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.wpgrid>div{background:#fff;border-radius:var(--r-m);padding:30px 28px}
+.asks{background:rgba(255,255,255,.06);border-radius:var(--r-m);padding:30px 30px 26px}
+.asks h3{color:#fff;font-family:var(--sans);font-size:16px;font-weight:700;margin-bottom:14px}
+.asks ul{list-style:none;display:grid;gap:12px}
+.asks li{font-family:var(--serif);font-size:var(--t-l);line-height:1.35;color:var(--leaf);background:rgba(0,0,0,.14);border-radius:16px;padding:14px 18px}
+@media (max-width:1100px){.wpsteps,.wpgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.dashsec{grid-template-columns:1fr;gap:28px}.herodash img{width:100%;margin-left:0}}
+@media (max-width:600px){.wpsteps,.wpgrid{grid-template-columns:1fr}.wpsteps li,.wpgrid>div{padding:26px 24px}.cs .csdash{padding:14px 10px 14px}.cs .csdash figcaption{padding:0 6px}.asks{padding:22px 18px}}
+.hero{grid-template-areas:"t f" "p f";row-gap:0}
+.hero .htx{grid-area:t;align-self:end}
+.hero .herodash{grid-area:f;align-self:center}
+.hero .hproof{grid-area:p;align-self:start;margin-top:26px}
+@media (max-width:900px){.hero{grid-template-areas:"t" "f" "p";row-gap:0}.hero .herodash{margin-top:34px}.hero .hproof{margin-top:22px}}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+.wpwho{background:#fff;border-radius:var(--r-l);padding:48px 56px;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}
+.wpwho .faces{display:flex;gap:14px}
+.wpwho .faces img{width:120px;height:133px;object-fit:cover;border-radius:var(--r-s);filter:grayscale(1)}
+.wpwho h2{font-size:clamp(30px,3.1vw,42px);line-height:1.08;margin-bottom:14px}
+.wpwho p{color:var(--body)}.wpwho p+p{margin-top:14px}
+@media (max-width:900px){.wpwho{grid-template-columns:1fr;padding:36px 28px;gap:24px}}
+@media (max-width:600px){.wpwho{padding:28px 22px;border-radius:24px}.wpwho .faces img{width:100px;height:111px}}

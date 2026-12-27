@@ -1,18 +1,22 @@
 # Newtro
 
-> Newtro is a Sydney tech consultancy run by Brent Werry and John Balestri. We rebuild websites and the systems behind them: CRM, automation, AI, Meta and Google ads tracked to sales, Xero and MYOB, portals, apps and live dashboards.
+> Newtro is a Sydney tech consultancy run by Brent Werry and John Balestri. We build live business dashboards, websites you update by asking, and the systems behind them: CRM, automation, AI, Meta and Google ads tracked to sales, Xero and MYOB, portals and apps.
 
 Newtro Pty Ltd, ABN 38 656 767 047. Directors: Brent Werry and John Balestri. Address: 30 Warayama Place, Rozelle NSW, Australia. Email: info@newtrodesigns.com. Serves businesses across Australia from Sydney.
 
 ## Key pages
 - [Home](https://newtro.ai/): what we do, how we move a business off spreadsheets, and common questions
-- [Services](https://newtro.ai/services/): websites and platforms, automation and AI, CRM integration, Meta and Google ads tracked to the sale, dashboards, Xero and MYOB, portals and apps, security and hosting, moving off spreadsheets
+- [Services](https://newtro.ai/services/): live dashboards, websites and platforms, automation and AI, CRM integration, Meta and Google ads tracked to the sale, dashboards, Xero and MYOB, portals and apps, security and hosting, moving off spreadsheets
 - [Our platforms](https://newtro.ai/case-studies/): Quote King, Garage to Rooms, Typed By Hand, Typed By Me, Button Pro
+- [WordPress website upgrade](https://newtro.ai/wordpress-website-upgrade/): moving off WordPress, Wix or Squarespace to a fast, secure site with an AI editor, with 301 redirects so links and SEO carry across
 - [About](https://newtro.ai/about/): Brent Werry and John Balestri, company details
 - [Contact](https://newtro.ai/contact/): book a free 30 minute call or send a message
 - [Privacy](https://newtro.ai/privacy/)
 
 ## Facts
+- Live dashboards: Newtro builds dashboards that put enquiries, jobs, cash and ad spend against sales on one screen that updates on its own. Newtro built the Garage to Rooms finance dashboard, built from the business bank account.
+- Websites: Newtro builds websites with an AI editor built in, so owners and staff update the site by asking in plain words. Australian hosting is available.
+- WordPress, Wix and Squarespace moves: every old address gets a 301 redirect to its new page and Search Console is watched after launch.
 - Pricing: the first call is free; after it Newtro sends a written plan with costs before any work starts.
 - Verified outcome: at Garage to Rooms, Meta ad enquiries land in Quote King as a job card in about 7 seconds with an automatic email reply, where they used to be typed in by hand 12 hours to 2.5 days later.
 - Typed By Me and Button Pro are published on the Apple App Store by Newtro Pty Ltd.
